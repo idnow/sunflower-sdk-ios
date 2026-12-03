@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.3.2] - 2026-12-02
+### Removed
+- `IDnowText` (SwiftUI): the `dataDetectors` property of `IDnowTextConfiguration` is removed, the phone numbers and the physical addresses are no longer detected. Use the new `detectsLinks` property to keep the links written as plain text tappable.
+
+### Added
+- `IDnowText` (SwiftUI): new `detectsLinks` property on `IDnowTextConfiguration`, `false` by default. When `true`, the links written as plain text (e.g. `https://www.idnow.io`) are tappable. `<a href>` links are always tappable.
+
+### Changed
+- `IDnowText` (SwiftUI): the component is now a native SwiftUI `Text` instead of a `UITextView`. The bold, italic and underline of the html text are kept. VoiceOver lists the links in the rotor, and a double tap still opens the first link. When `onTap` is `nil`, a tapped link is opened by the system.
+
+### Fixed
+- `IDnowText` (SwiftUI): the text height is now updated when the available width changes, e.g. on a rotation from landscape to portrait (the text was kept on its previous number of lines).
+-`IDnowControl` (SwiftUI): the title text color is now the body color and no more the heading color.
+-`IDnowTutorialStep` (UIKit): the title attribute text color is now the heading color and no more the body color.
+
 ## [2.3.1] - 2026-11-26
 ### Added
 - Icon set: `CardTilt`, `ElementPaste`, `ScanRectangle`, `SpecialCharacters`, `ZoomIn` and `ZoomOut` are now available through `IDnowIcon`, in both `SunflowerUIKit` and `SunflowerSwiftUI`.

@@ -23,13 +23,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SunflowerUIKit",
-            url: "https://github.com/idnow/sunflower-sdk-ios/releases/download/2.3.1/SunflowerUIKit.xcframework.zip",
-            checksum: "ca523d19fd8ee60728ba7f82b9370343f3c4fb186d3debf2bac238bc2455a953"
+            url: "https://github.com/idnow/sunflower-sdk-ios/releases/download/2.3.2/SunflowerUIKit.xcframework.zip",
+            checksum: "c17e9e194c86b902ef9304067cf7cf9f327459bdca51bd196ae1bf346fc0274e"
         ),
         .binaryTarget(
             name: "SunflowerSwiftUI",
-            url: "https://github.com/idnow/sunflower-sdk-ios/releases/download/2.3.1/SunflowerSwiftUI.xcframework.zip",
-            checksum: "ccb32dbe8244d621a1b4f6b8f43ed3fec6dc6881a88aed3f0463551e290ff17b"
+            url: "https://github.com/idnow/sunflower-sdk-ios/releases/download/2.3.2/SunflowerSwiftUI.xcframework.zip",
+            checksum: "7238c4589db1f5ea6fb3520341f8974d546250c0e952934f6320c8e5d16950c6"
         ),
         .target(
              // Main target which contains both SunflowerUIKit and the lottie dependency. Automatically downloaded when client fetch Sunflower.
