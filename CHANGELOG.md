@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.4.0] - 2026-12-23
+### Added
+- `IDnowStepsProgressIndicator` (UIKit & SwiftUI): new component displaying the steps of a process as a vertical list. Each step (`IDnowStepsProgressItem`) has a title, an optional subtitle, a state (`IDnowStepsProgressState`: `.pending`, `.active`, `.success`, `.error`, `.processing`) and a progress. VoiceOver reads each step and its transitions; the wording can be replaced through `accessibilityWording` (`IDnowStepsProgressAccessibilityWording`).
+
 ## [2.3.2] - 2026-12-02
 ### Removed
 - `IDnowText` (SwiftUI): the `dataDetectors` property of `IDnowTextConfiguration` is removed, the phone numbers and the physical addresses are no longer detected. Use the new `detectsLinks` property to keep the links written as plain text tappable.
@@ -11,6 +15,7 @@
 - `IDnowText` (SwiftUI): the component is now a native SwiftUI `Text` instead of a `UITextView`. The bold, italic and underline of the html text are kept. VoiceOver lists the links in the rotor, and a double tap still opens the first link. When `onTap` is `nil`, a tapped link is opened by the system.
 
 ### Fixed
+- `IDnowPinField` (SwiftUI): the delete key of the keyboard now removes the last entered digit, with or without VoiceOver (it did nothing).
 - `IDnowText` (SwiftUI): the text height is now updated when the available width changes, e.g. on a rotation from landscape to portrait (the text was kept on its previous number of lines).
 -`IDnowControl` (SwiftUI): the title text color is now the body color and no more the heading color.
 -`IDnowTutorialStep` (UIKit): the title attribute text color is now the heading color and no more the body color.
